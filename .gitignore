@@ -1,0 +1,5 @@
+tracevault
+*.db
+*.db-shm
+*.db-wal
+TRACEVAULT-source.zip
